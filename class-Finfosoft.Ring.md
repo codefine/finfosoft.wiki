@@ -10,7 +10,7 @@ IE9.0及以上浏览器
 
 Name | Type | Necessary | Description | Default | Arguments
 ---- | ---- | --------- | ----------- | ------- | ---------
-el | String | true | 元素选择器 | - | -
+el | String | true | 容器DOM选择器 | - | -
 startDeg | Number | true | 起始角度(0度 -> x轴正向)  | - | -
 endDeg | Number | true | 结束角度(0度 -> x轴正向)  | - | -
 lineWidth | Number | false | 滚动条宽度  | 20%容器宽度 | -
@@ -20,8 +20,7 @@ initVal | Number | false | 初始数据  | 0 | -
 
 ## METHODS
 
-> `reset()`  
-> 重置，回到上次记录值的状态
+* `reset()` 重置，回到上次记录值的状态
 
 ## EXAMPLE
 
