@@ -1,1 +1,2 @@
-* [START]()
+* [class Finfosoft.Ring](https://github.com/codefine/finfosoft/wiki/class-Finfosoft.Ring)
+* [class Finfosoft.OnOff](https://github.com/codefine/finfosoft/wiki/class-Finfosoft.OnOff)
