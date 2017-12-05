@@ -35,3 +35,6 @@ new Finfosoft.Ring({
     initVal: 20
 });
 ```
+
+## LIVE-DEMO
+[https://codefine.github.io/finfosoft/examples/Ring.html](https://codefine.github.io/finfosoft/examples/Ring.html)
