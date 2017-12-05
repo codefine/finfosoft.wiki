@@ -2,9 +2,9 @@
 
 开关
 
-## SUPPORT
+## ATTENTION
 
-IE9.0及以上浏览器
+容器宽高比要求： 4 : 1
 
 ## OPTIONS
 
