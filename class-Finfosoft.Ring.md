@@ -2,9 +2,9 @@
 
 环形滚动条
 
-## SUPPORT
+## ATTENTION
 
-IE9.0及以上浏览器
+容器推荐宽高比： 1 : 1
 
 ## OPTIONS
 
