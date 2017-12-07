@@ -17,6 +17,10 @@ initPlug | Array | false | 初始附加件数据  | [0, '-'] | -
 onTimeChanged | Function | false | 时间变化回调  | - | timeData
 onUnitChanged | Function | false | 单位变化回调  | - | plugVal
 
+> 如果开始时间和结束时间相同，则默认渲染整个表盘
+
+> initPlug如果不设置或者无法隐式转化为true，将不做功能渲染
+
 ## EXAMPLE
 
 ``` js
