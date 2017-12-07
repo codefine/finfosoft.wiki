@@ -12,8 +12,8 @@ Name | Type | Necessary | Description | Default | Arguments
 ---- | ---- | --------- | ----------- | ------- | ---------
 el | String | true | 容器DOM选择器 | - | -
 mainColor | String | false | 滚动条主色  | '#1ab394' | -
-initVal | Array | false | 初始时间数据  | [[0, 0], [0, 0]] | -
-initUnit | String | false | 初始单位数据  | 0 | -
+initVal | Array | false | 初始时间数据  | [ [0, 0], [0, 0] ] | -
+initUnit | String | false | 初始单位数据  | - | -
 onTimeChanged | Function | false | 时间变化回调  | - | timeData
 onUnitChanged | Function | false | 单位变化回调  | - | unitData
 
