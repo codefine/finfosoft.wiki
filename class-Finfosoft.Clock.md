@@ -15,7 +15,7 @@ mainColor | String | false | 滚动条主色  | '#1ab394' | -
 initVal | Array | false | 初始时间数据  | [ [0, 0], [0, 0] ] | -
 initPlug | Array | false | 初始附加件数据  | [0, '-'] | -
 onTimeChanged | Function | false | 时间变化回调  | - | timeData
-onUnitChanged | Function | false | 单位变化回调  | - | unitData
+onUnitChanged | Function | false | 单位变化回调  | - | plugVal
 
 ## EXAMPLE
 
@@ -28,8 +28,8 @@ new Finfosoft.Clock({
     onTimeChanged: function(timeData) {
         console.log(timeData);
     },
-    onUnitChanged: function(unitData) {
-        console.log(unitData);
+    onUnitChanged: function(plugVal) {
+        console.log(plugVal);
     }
 });
 ```
