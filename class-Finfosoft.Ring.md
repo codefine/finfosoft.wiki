@@ -1,6 +1,6 @@
 ## NAME
 
-环形滚动条
+环形进度条
 
 ## ATTENTION
 
