@@ -23,8 +23,8 @@ onUnitChanged | Function | false | 单位变化回调  | - | plugVal
 new Finfosoft.Clock({
     el: '.app',
     mainColor: '#1ab394',
-    initUnit: [10.6, 'Hz'],
     initVal: [ [4, 10], [14, 0] ],
+    initPlug: [10.6, 'Hz'],
     onTimeChanged: function(timeData) {
         console.log(timeData);
     },
