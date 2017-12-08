@@ -7,7 +7,7 @@ loading层
 
 Name | Type | Necessary | Description | Default | Arguments
 ---- | ---- | --------- | ----------- | ------- | ---------
-shade| array | false | 遮罩颜色和透明度  |[0.7,'#ffffff'] | -
+shade| array | false | 遮罩透明度和颜色  |[0.7,'#ffffff'] | -
 msg  | String| false | 提示文字  |'loading...' | -
 color| String| false | 文字颜色  |'#000000'| -
 time | int   | false | 等待时间  | 0 | -
