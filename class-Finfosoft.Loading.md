@@ -24,7 +24,7 @@ time | int   | false | 等待时间  | 0 | -
 
 ``` js
     new Finfosoft.Loading({
-          shade:['0.3','#000000'],
+          shade:[0.3,'#000000'],
           color:'#ffffff',
           msg:'loading...',
           time:4000
