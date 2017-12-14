@@ -12,38 +12,48 @@ Name | Type | Necessary | Description | Default | Arguments
 ---- | ---- | --------- | ----------- | ------- | ---------
 el | String | true | 容器DOM选择器 | - | -
 initVal | Array | true | 初始下拉菜单数据  | - | -
-headerText | String | false | 头部输出初始内容  | initVal[0] | -
 layoutCount | Number | false | 显示的下拉菜单个数  | 5 | -
 textIndent | Number | false | 内容首字母/汉字缩进  | 30 | -
-headerBg | String | false | 头部输出初始背景色  | ‘#f9f8e8’ | -
-headerHeight | Number | false | 头部输出初始高度  | 30 | -
-optionBg | String | false | 下拉菜单初始背景色  | ‘#ffe1b6 | -
-isBottomPull | Boolean | false | 是否创建底部下拉按钮  | true | -
-bottomPullHeight | Number | false | 下拉按钮初始高度 | 20 | -
-bottomPullBg | String | false | 下拉按钮初始背景色  | ‘#f9f8e8’ | -
+itemHeight | Number | false | 每个选项的高度  | 30 | -
+optionBg | String | false | 下拉菜单初始背景色  | '#ffe1b6' | -
+barBg | String | false | 滚动条的背景色 | '#ee712b' | -
+dragBg | String | false | 滚动条滑块的背景色  | '#8e3343' | -
 unfload | Boolean | false | 初始是否展开下拉菜单  | false | -
 onChanged | Function | false | 选择改变回调  | - | index,value
 
+> 如果initVal.length为1，则初始下拉菜单内容默认为initVal[0]里对象的name值
+
+> 如果initVal.length为2，则初始下拉菜单内容默认为initVal[0]里对象的initVal[1]对应的值
 
 ## EXAMPLE
 
 ``` js
+var data = [[
+		{"name":"ss1","id":1,"device_name":'qwe'},
+		{"name":"ss2","id":2,"device_name":'sgfd'},
+		{"name":"ss3","id":3,"device_name":'fghj'},
+		{"name":"ss4","id":4,"device_name":'xcvb'},
+		{"name":"ss5","id":5,"device_name":'ASD'},
+		{"name":"ss6","id":6,"device_name":'FGH'},
+		{"name":"ss7","id":7,"device_name":'CXVB'},
+		{"name":"ss8","id":8,"device_name":'dsa'},
+		{"name":"ss9","id":9,"device_name":'FGqdsH'},
+		{"name":"ss10","id":0,"device_name":'CXVdsB'}
+	],"name"]
+			
+		
 new Finfosoft.Selecter({
 	el : "#test",                              
-	initVal : [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
-	headerText : "测试",
-	layoutCount : 5,
-	textIndent : 50,
-	headerBg : "#f9f8e8",
-	headerHeight : 30,
+	initVal : data,
+	layoutCount : 4,
+	textIndent : 30,
+	itemHeight : 30,
 	optionBg : "#ffe1b6",
-	isBottomPull : true,
-	bottomPullHeight : 20,
-	bottomPullBg : "#f9f8e8", 
+	barBg:"#ee712b",
+	dragBg:"#8e3343",
 	unfload : true,                              
-	onChanged: function(index,value) {
-		console.log("index ==" + index + "---" + typeof(index));
-		console.log("value ==" + value + "---" + typeof(value));
+	onChanged: function(index) {
+		console.log("index ==" + index + "---" + typeof(index));			
 	}
 })
 ```
